@@ -1,4 +1,3 @@
-# TODO
 - [ ] `man` pages
 - [ ] `mcollector` should be able to search by itself for key-value pairs, thus giving keywords on the command line can be optional
 - [ ] `mcollector` should take data files as optional parameters without using a command line flag. Thus you should use the `mcollector` with shell expansion. I removed the ability to give prefixes for the data directory, as this could result in a double read of the data files depending on the UNIX find implementation.
