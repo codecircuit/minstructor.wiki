@@ -1,0 +1,13 @@
+# TODO
+- [ ] `man` pages
+- [ ] `mcollector` should be able to search by itself for key-value pairs, thus giving keywords on the command line can be optional
+- [ ] `mcollector` should take data files as optional parameters without using a command line flag. Thus you should use the `mcollector` with shell expansion. I removed the ability to give prefixes for the data directory, as this could result in a double read of the data files depending on the UNIX find implementation.
+- [ ] `mcollector` should *somehow* mention if a file does not contain any keyword at all, as this might be caused by an unknown error
+- [ ] add how to install gems and how to setup the PATH variable appropriately in documentation
+- [ ] the `mcollector` should not search recursively for output files, as this is not intuitive
+- [ ] suport other assignment strategies (:,->,<space>) in `mcollector`
+- [ ] `mcollector`: enable filename column in CSV output. This is useful, as one can immediately see if an output file misses some values, because of errors.
+- [ ] `minstructor`: enable verbose output file name; mention in `man` page why it is beneficial to have a verbose all information including output of your application
+- [ ] create more tests
+  - `./minstructor -c "./myapp [1,2] -c [3,4]"`
+  - `./minstructor -c "./myapp ~/mayarg0 ~/myarg2" -n 10 -o pth/to/output/prefix`
