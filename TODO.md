@@ -4,7 +4,9 @@
 - [ ] `mcollector` should *somehow* mention if a file does not contain any keyword at all, as this might be caused by an unknown error
 - [ ] add how to install gems and how to setup the PATH variable appropriately in documentation
 - [ ] the `mcollector` should not search recursively for output files, as this is not intuitive
-- [ ] suport other assignment strategies (:,->,<space>) in `mcollector`
+- [ ] support other assignment strategies (:,->,<space>) in `mcollector`
+- [ ] `mcollector` add test for keyword is mentioned multiple times in output, but only assigned once.
+- [ ] `mcollector` add test for CSV output into file.
 - [ ] `mcollector`: enable filename column in CSV output. This is useful, as one can immediately see if an output file misses some values, because of errors.
 - [ ] `minstructor`: enable verbose output file name; mention in `man` page why it is beneficial to have a verbose all information including output of your application
 - [x] create more tests
