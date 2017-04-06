@@ -1,17 +1,17 @@
 - [ ] `man` pages
 - [ ] `mcollector` should be able to search by itself for key-value pairs, thus giving keywords on the command line can be optional
-- [ ] `mcollector` should take data files as optional parameters without using a command line flag. Thus you should use the `mcollector` with shell expansion. I removed the ability to give prefixes for the data directory, as this could result in a double read of the data files depending on the UNIX find implementation.
-- [ ] `mcollector` should *somehow* mention if a file does not contain any keyword at all, as this might be caused by an unknown error
+- [ ] `mcollector` should take data files as optional parameters without using a command line flag. Thus you should use the `mcollector` with shell expansion.
+- [x] `mcollector` should *somehow* mention if a file does not contain any keyword at all, as this might be caused by an unknown error
 - [ ] add how to install gems and how to setup the PATH variable appropriately in documentation
-- [ ] the `mcollector` should not search recursively for output files, as this is not intuitive
-- [ ] support other assignment strategies (:,->,<space>) in `mcollector`
-- [ ] `mcollector` add test for keyword is mentioned multiple times in output, but only assigned once.
-- [ ] `mcollector` add test for CSV output into file.
-- [ ] `mcollector`: enable filename column in CSV output. This is useful, as one can immediately see if an output file misses some values, because of errors.
+- [x] the `mcollector` should not search recursively for output files, as this is not intuitive
+- [x] support other assignment strategies (:,->) in `mcollector`
+- [x] `mcollector` add test for keyword is mentioned multiple times in output, but only assigned once.
+- [x] `mcollector` add test for CSV output into file.
+- [x] `mcollector`: enable filename column in CSV output. This is useful, as one can immediately see if an output file misses some values, because of errors.
 - [ ] `minstructor`: enable verbose output file name; mention in `man` page why it is beneficial to have a verbose all information including output of your application
 - [x] create more tests
   - `./minstructor -c "./myapp [1,2] -c [3,4]"`
   - `./minstructor -c "./myapp ~/mayarg0 ~/myarg2" -n 10 -o pth/to/output/prefix`
 - [ ] `minstructor`: the output file name generation searches up to now for the first free index `<prefix>_<index>.txt` and starts generating commands from that index forward. This results in files being overwritten, e.g. if you have `out_3.txt`, `out_5.txt` in the output file directory, file `out_5.txt` will be overwritten. The `minstructor` should search in the output directory for such cases, and ask the user if some files should be overwritten.
 - [ ] `mcollector` enable piping. E.g. `cat out0.txt out1.txt | mcollector -k ...` or `mcollector -k ... < out0.txt < out1.txt`
-- [ ] `mcollector` enable `--sort-output` flag
+- [x] `mcollector` enable `--sort` flag
