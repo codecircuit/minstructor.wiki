@@ -1,6 +1,6 @@
 - [ ] `man` pages
 - [ ] `mcollector` should be able to search by itself for key-value pairs, thus giving keywords on the command line can be optional
-- [ ] `mcollector` should take data files as optional parameters without using a command line flag. Thus you should use the `mcollector` with shell expansion.
+- [x] `mcollector` should take data files as optional parameters without using a command line flag. Thus you should use the `mcollector` with shell expansion.
 - [x] `mcollector` should *somehow* mention if a file does not contain any keyword at all, as this might be caused by an unknown error
 - [ ] add how to install gems and how to setup the PATH variable appropriately in documentation
 - [x] the `mcollector` should not search recursively for output files, as this is not intuitive
