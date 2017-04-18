@@ -12,6 +12,6 @@
 - [x] create more tests
   - `./minstructor -c "./myapp [1,2] -c [3,4]"`
   - `./minstructor -c "./myapp ~/mayarg0 ~/myarg2" -n 10 -o pth/to/output/prefix`
-- [ ] `minstructor`: the output file name generation searches up to now for the first free index `<prefix>_<index>.txt` and starts generating commands from that index forward. This results in files being overwritten, e.g. if you have `out_3.txt`, `out_5.txt` in the output file directory, file `out_5.txt` will be overwritten. The `minstructor` should search in the output directory for such cases, and ask the user if some files should be overwritten.
+- [x] `minstructor`: the output file name generation searches up to now for the first free index `<prefix>_<index>.txt` and starts generating commands from that index forward. This results in files being overwritten, e.g. if you have `out_3.txt`, `out_5.txt` in the output file directory, file `out_5.txt` will be overwritten. The `minstructor` should search in the output directory for such cases, and ask the user if some files should be overwritten.
 - [ ] `mcollector` enable piping. E.g. `cat out0.txt out1.txt | mcollector -k ...` or `mcollector -k ... < out0.txt < out1.txt`
 - [x] `mcollector` enable `--sort` flag
