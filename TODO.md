@@ -1,2 +1,3 @@
 - [ ] `minstructor`: enable verbose output file name; mention in `man` page why it is beneficial to have a verbose all information including output of your application
 - [ ] `mcollector` enable piping. E.g. `cat out0.txt out1.txt | mcollector -k ...` or `mcollector -k ... < out0.txt < out1.txt`
+- [ ] add E-Mail and github repo link on man pages
