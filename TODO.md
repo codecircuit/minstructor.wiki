@@ -2,3 +2,4 @@
 - [ ] `mcollector` enable piping. E.g. `cat out0.txt out1.txt | mcollector -k ...` or `mcollector -k ... < out0.txt < out1.txt`
 - [ ] add E-Mail and github repo link on man pages
 - [ ] `minstructor` with slurm backend reasonable Jobname support
+- [ ] add autocompletion for shell
