@@ -3,3 +3,12 @@
 - [ ] add E-Mail and github repo link on man pages
 - [ ] `minstructor` with slurm backend reasonable Jobname support
 - [ ] add autocompletion for shell
+- [ ] output like
+
+```
+Report:
+  - foo = 4
+  - bar = 5
+```
+
+results in the column `Report` being created while collecting the data. This is not intended.
