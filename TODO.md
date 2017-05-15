@@ -12,3 +12,5 @@ Report:
 ```
 
 results in the column `Report` being created while collecting the data. This is not intended.
+
+- [ ] asking for confirmation with the `-i` and `-o` flag does not work for the mcollector.
