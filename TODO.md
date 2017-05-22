@@ -3,4 +3,3 @@
 - [ ] add E-Mail and github repo link on man pages
 - [ ] `minstructor` with slurm backend reasonable Jobname support
 - [ ] add autocompletion for shell
-- [ ] asking for confirmation with the `-i` and `-o` flag does not work for the mcollector.
