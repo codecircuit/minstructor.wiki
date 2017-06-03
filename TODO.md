@@ -2,3 +2,4 @@
 - [ ] `mcollector` enable piping. E.g. `cat out0.txt out1.txt | mcollector -k ...` or `mcollector -k ... < out0.txt < out1.txt`
 - [ ] `minstructor` with slurm backend reasonable Jobname support
 - [ ] add autocompletion for shell
+- [ ] `what():  std::bad_alloc: out of memory` should not be recognized as key assignment pattern
