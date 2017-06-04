@@ -4,3 +4,4 @@
 - [ ] add autocompletion for shell
 - [ ] `what():  std::bad_alloc: out of memory` should not be recognized as key assignment pattern
 - [ ] `:terminate called after throwing an instance of 'thrust::system::detail::bad_alloc'` should not be recognized as a key assignment pattern
+- [ ] `curr-date = 2017-05-03` should be recognized correctly by mcollector
