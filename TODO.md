@@ -1,7 +1,0 @@
-- [ ] `minstructor`: enable verbose output file name; mention in `man` page why it is beneficial to have a verbose all information including output of your application
-- [ ] `mcollector` enable piping. E.g. `cat out0.txt out1.txt | mcollector -k ...` or `mcollector -k ... < out0.txt < out1.txt`
-- [ ] `minstructor` with slurm backend reasonable Jobname support
-- [ ] add autocompletion for shell
-- [ ] `what():  std::bad_alloc: out of memory` should not be recognized as key assignment pattern
-- [ ] `:terminate called after throwing an instance of 'thrust::system::detail::bad_alloc'` should not be recognized as a key assignment pattern
-- [ ] `curr-date = 2017-05-03` should be recognized correctly by mcollector
